@@ -10,3 +10,4 @@ This project demonstrates practical GitHub skills and Markdown formatting.
 
 ```text
 commit — a saved snapshot of your changes
+See #1 for my assignment checklist
